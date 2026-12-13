@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="55%" stop-color="#111218"/>
+      <stop offset="100%" stop-color="#0C141D"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 110) rotate(90) scale(190 240)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1050 240) rotate(90) scale(170 210)">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="22" fill="url(#bgGrad)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#dots)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#glowCyan)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#glowEmerald)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="21" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Left Editorial Copy -->
+  <g transform="translate(64, 58)">
+    <rect x="0" y="0" width="218" height="28" rx="14" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.32"/>
+    <circle cx="16" cy="14" r="4" fill="#38BDF8"/>
+    <text x="28" y="18.5" fill="#BAE6FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600">Antigravity Quota Rings · v1.1.0</text>
+
+    <text x="0" y="84" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="800" letter-spacing="-0.02em">反重力额度监控插件</text>
+    <text x="0" y="122" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400">左侧边栏双半环额度监控 · 实时测速 · 10 项上下文占用 · 4 池可用额度详单</text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 158)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="114" height="32" rx="8" fill="#18181B" stroke="#27272A"/>
+      <circle cx="16" cy="16" r="3.5" fill="#34D399"/>
+      <text x="27" y="20.5" fill="#E4E4E7">零 npm 依赖</text>
+
+      <rect x="126" y="0" width="144" height="32" rx="8" fill="#18181B" stroke="#27272A"/>
+      <circle cx="142" cy="16" r="3.5" fill="#38BDF8"/>
+      <text x="153" y="20.5" fill="#E4E4E7">0 上下文 Token</text>
+
+      <rect x="282" y="0" width="136" height="32" rx="8" fill="#18181B" stroke="#27272A"/>
+      <circle cx="298" cy="16" r="3.5" fill="#F59E0B"/>
+      <text x="309" y="20.5" fill="#E4E4E7">不改 app.asar</text>
+
+      <rect x="430" y="0" width="118" height="32" rx="8" fill="#18181B" stroke="#27272A"/>
+      <circle cx="446" cy="16" r="3.5" fill="#A855F7"/>
+      <text x="457" y="20.5" fill="#E4E4E7">无更新弹窗</text>
+    </g>
+
+    <text x="0" y="224" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">兼容 Antigravity Desktop 2.0 ~ 2.40+（http:// 与 https:// 本地窗口自动发现）</text>
+  </g>
+
+  <!-- Right Dual-Ring Card Preview -->
+  <g transform="translate(808, 46)">
+    <rect x="0" y="0" width="328" height="248" rx="18" fill="#141418" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+    <!-- Card Top Legend + ... -->
+    <circle cx="28" cy="28" r="4.5" fill="#38BDF8"/>
+    <text x="38" y="32" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">上 5h</text>
+    <circle cx="88" cy="28" r="4.5" fill="#34D399"/>
+    <text x="98" y="32" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">下 周限</text>
+    <circle cx="286" cy="28" r="2" fill="#A1A1AA"/>
+    <circle cx="294" cy="28" r="2" fill="#A1A1AA"/>
+    <circle cx="302" cy="28" r="2" fill="#A1A1AA"/>
+
+    <!-- Left Ring: Gemini -->
+    <g transform="translate(36, 56)">
+      <svg x="0" y="0" width="116" height="116" viewBox="0 0 68 68">
+        <path d="M 8.77 27.71 A 26 26 0 0 1 59.23 27.71" stroke="#27272A" stroke-width="5.8" stroke-linecap="round" fill="none"/>
+        <path d="M 8.77 40.29 A 26 26 0 0 0 59.23 40.29" stroke="#27272A" stroke-width="5.8" stroke-linecap="round" fill="none"/>
+        <path d="M 8.77 27.71 A 26 26 0 0 1 59.23 27.71" pathLength="100" stroke="#F59E0B" stroke-width="5.8" stroke-linecap="round" stroke-dasharray="100 100" stroke-dashoffset="77.7" fill="none"/>
+        <path d="M 8.77 40.29 A 26 26 0 0 0 59.23 40.29" pathLength="100" stroke="#34D399" stroke-width="5.8" stroke-linecap="round" stroke-dasharray="100 100" stroke-dashoffset="62" fill="none"/>
+      </svg>
+      <text x="58" y="51" text-anchor="middle" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700">22%</text>
+      <line x1="39" y1="58" x2="77" y2="58" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+      <text x="58" y="75" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700">38%</text>
+      <text x="58" y="136" text-anchor="middle" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">Gemini</text>
+    </g>
+
+    <!-- Right Ring: Claude & GPT -->
+    <g transform="translate(176, 56)">
+      <svg x="0" y="0" width="116" height="116" viewBox="0 0 68 68">
+        <path d="M 8.77 27.71 A 26 26 0 0 1 59.23 27.71" stroke="#27272A" stroke-width="5.8" stroke-linecap="round" fill="none"/>
+        <path d="M 8.77 40.29 A 26 26 0 0 0 59.23 40.29" stroke="#27272A" stroke-width="5.8" stroke-linecap="round" fill="none"/>
+        <path d="M 8.77 27.71 A 26 26 0 0 1 59.23 27.71" pathLength="100" stroke="#38BDF8" stroke-width="5.8" stroke-linecap="round" stroke-dasharray="100 100" stroke-dashoffset="0" fill="none"/>
+        <path d="M 8.77 40.29 A 26 26 0 0 0 59.23 40.29" pathLength="100" stroke="#34D399" stroke-width="5.8" stroke-linecap="round" stroke-dasharray="100 100" stroke-dashoffset="0" fill="none"/>
+      </svg>
+      <text x="58" y="51" text-anchor="middle" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">100%</text>
+      <line x1="39" y1="58" x2="77" y2="58" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+      <text x="58" y="75" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">100%</text>
+      <text x="58" y="136" text-anchor="middle" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">Claude &amp; GPT</text>
+    </g>
+
+    <!-- Bottom Caption inside Card -->
+    <rect x="20" y="210" width="288" height="24" rx="6" fill="#FFFFFF" fill-opacity="0.04"/>
+    <text x="164" y="226" text-anchor="middle" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5">有色 = 可用剩余 · 空槽 = 已消耗 · 紧贴「设置」上方</text>
+  </g>
+</svg>

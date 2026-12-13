@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "host": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/mcp-entry.mjs"
+      ]
+    }
+  }
+}

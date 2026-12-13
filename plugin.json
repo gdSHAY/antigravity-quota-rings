@@ -1,0 +1,7 @@
+{
+  "name": "quota-rings",
+  "displayName": "配额双环",
+  "version": "1.0.0",
+  "description": "在左侧边栏「设置」上方用双半环实时显示 Gemini 与 Claude & GPT 的 5h / 周限剩余额度，零依赖、无更新提示。",
+  "logo": "assets/logo.svg"
+}

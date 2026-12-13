@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" fill="none">
+  <rect width="1200" height="460" rx="20" fill="#0D0E12"/>
+  <rect x="1" y="1" width="1198" height="458" rx="19" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+
+  <!-- Left Panel: Split-Ring Anatomy -->
+  <g transform="translate(32, 28)">
+    <rect width="548" height="404" rx="14" fill="#14151B" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="24" y="34" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700">一、双半环视觉结构图解</text>
+    <text x="24" y="56" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5">像电量条一样直观：有色弧段代表剩余可用，深灰底槽代表已消耗</text>
+
+    <!-- Enlarged Annotated Ring -->
+    <g transform="translate(184, 96)">
+      <svg x="0" y="0" width="180" height="180" viewBox="0 0 68 68">
+        <path d="M 8.77 27.71 A 26 26 0 0 1 59.23 27.71" stroke="#27272A" stroke-width="5.6" stroke-linecap="round" fill="none"/>
+        <path d="M 8.77 40.29 A 26 26 0 0 0 59.23 40.29" stroke="#27272A" stroke-width="5.6" stroke-linecap="round" fill="none"/>
+        <path d="M 8.77 27.71 A 26 26 0 0 1 59.23 27.71" pathLength="100" stroke="#38BDF8" stroke-width="5.6" stroke-linecap="round" stroke-dasharray="100 100" stroke-dashoffset="35" fill="none"/>
+        <path d="M 8.77 40.29 A 26 26 0 0 0 59.23 40.29" pathLength="100" stroke="#34D399" stroke-width="5.6" stroke-linecap="round" stroke-dasharray="100 100" stroke-dashoffset="22" fill="none"/>
+      </svg>
+      <text x="90" y="79" text-anchor="middle" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">65%</text>
+      <line x1="62" y1="90" x2="118" y2="90" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>
+      <text x="90" y="114" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">78%</text>
+    </g>
+
+    <!-- Callout Lines & Labels -->
+    <!-- Top Left: 5h colored -->
+    <polyline points="205,134 150,104 28,104" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.3"/>
+    <circle cx="205" cy="134" r="3" fill="#38BDF8"/>
+    <text x="28" y="96" fill="#BAE6FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600">上半环 = 5h 剩余额度</text>
+    <text x="28" y="122" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5">从左向右填充（天蓝）</text>
+
+    <!-- Top Right: Empty Track -->
+    <polyline points="343,134 396,104 520,104" stroke="#71717A" stroke-opacity="0.8" stroke-width="1.3" stroke-dasharray="3 3"/>
+    <circle cx="343" cy="134" r="3" fill="#71717A"/>
+    <text x="520" y="96" text-anchor="end" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600">深灰空槽 = 已消耗</text>
+    <text x="520" y="122" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5">消耗越多空槽越长</text>
+
+    <!-- Bottom Left: Weekly colored -->
+    <polyline points="212,248 154,282 28,282" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.3"/>
+    <circle cx="212" cy="248" r="3" fill="#34D399"/>
+    <text x="28" y="274" fill="#A7F3D0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600">下半环 = 周限剩余额度</text>
+    <text x="28" y="300" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5">独立追踪 7 天周期（翠绿）</text>
+
+    <!-- Bottom Right: Center Readout -->
+    <polyline points="315,196 392,250 520,250" stroke="#A1A1AA" stroke-opacity="0.55" stroke-width="1.3"/>
+    <circle cx="315" cy="196" r="3" fill="#FAFAFA"/>
+    <text x="520" y="242" text-anchor="end" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600">环内上下双行读数</text>
+    <text x="520" y="268" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5">上 5h% / 下 周限%</text>
+
+    <!-- Color Threshold Bar -->
+    <g transform="translate(24, 330)">
+      <rect width="500" height="52" rx="10" fill="#1B1C24" stroke="#FFFFFF" stroke-opacity="0.06"/>
+      <text x="16" y="21" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600">三级剩余电量预警配色</text>
+
+      <circle cx="22" cy="37" r="4.5" fill="#38BDF8"/>
+      <circle cx="34" cy="37" r="4.5" fill="#34D399"/>
+      <text x="45" y="41" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5">&gt; 30% 充裕（蓝 / 绿）</text>
+
+      <circle cx="215" cy="37" r="4.5" fill="#F59E0B"/>
+      <text x="226" y="41" fill="#FDE68A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5">15% ~ 30% 预警（琥珀）</text>
+
+      <circle cx="385" cy="37" r="4.5" fill="#F87171"/>
+      <text x="396" y="41" fill="#FECACA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5">≤ 15% 告急（红）</text>
+    </g>
+  </g>
+
+  <!-- Right Panel: 3-Layer Interaction & Architecture -->
+  <g transform="translate(604, 28)">
+    <rect width="564" height="404" rx="14" fill="#14151B" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="24" y="34" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700">二、三层交互与按需采集设计</text>
+    <text x="24" y="56" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5">平时超轻量常驻，点击才拉取全量轨迹，绝不拖慢 Antigravity</text>
+
+    <!-- Level 1 -->
+    <g transform="translate(24, 78)">
+      <rect width="516" height="86" rx="10" fill="#191A22" stroke="#38BDF8" stroke-opacity="0.24"/>
+      <rect x="14" y="16" width="28" height="28" rx="8" fill="#38BDF8" fill-opacity="0.16"/>
+      <text x="28" y="35" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">1</text>
+      <text x="54" y="29" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700">常驻双环卡片（左侧边栏「设置」正上方）</text>
+      <text x="54" y="51" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">每 15 秒轮询一次本地 RetrieveUserQuotaSummary · 左击卡片立即强制刷新</text>
+      <text x="54" y="70" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5">独立 Shadow DOM 隔离样式，深浅色主题自动适配，随边栏折叠自动隐藏</text>
+    </g>
+
+    <!-- Level 2 -->
+    <g transform="translate(24, 178)">
+      <rect width="516" height="86" rx="10" fill="#191A22" stroke="#34D399" stroke-opacity="0.24"/>
+      <rect x="14" y="16" width="28" height="28" rx="8" fill="#34D399" fill-opacity="0.16"/>
+      <text x="28" y="35" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">2</text>
+      <text x="54" y="29" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700">悬停速览浮窗（鼠标移入卡片自动弹出）</text>
+      <text x="54" y="51" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">展示 Gemini 与 Claude &amp; GPT 精确小数百分比（如 22.3%）与重置倒计时</text>
+      <text x="54" y="70" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5">Portal 挂载于 body 顶层，彻底避免被侧边栏 overflow: hidden 裁切</text>
+    </g>
+
+    <!-- Level 3 -->
+    <g transform="translate(24, 278)">
+      <rect width="516" height="102" rx="10" fill="#191A22" stroke="#C084FC" stroke-opacity="0.28"/>
+      <rect x="14" y="16" width="28" height="28" rx="8" fill="#C084FC" fill-opacity="0.16"/>
+      <text x="28" y="35" text-anchor="middle" fill="#C084FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">3</text>
+      <text x="54" y="29" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700">点击右上角 ··· 展开完整详单面板</text>
+      <text x="54" y="51" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">① 四格实时测速：输出速度 / 首字延迟 / 平均速度 / 单步与累计估算费用</text>
+      <text x="54" y="70" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">② 上下文窗口：10 色分段条 + 10 项明细（工具结果/模型回复/技能/规则等）</text>
+      <text x="54" y="89" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">③ 可用额度进度条 + 订阅等级徽章（仅面板开启时按 3.5 秒按需拉取轨迹）</text>
+    </g>
+  </g>
+</svg>
